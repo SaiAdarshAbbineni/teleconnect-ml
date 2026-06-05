@@ -50,8 +50,8 @@ Targeting the top 100 model-ranked customers reached 59 churners in the held-out
 ## Installation
 
 ```bash
-git clone https://github.com/your-username/teleconnect-ml-assignment.git
-cd teleconnect-ml-assignment
+git clone https://github.com/SaiAdarshAbbineni/teleconnect-ml.git
+cd teleconnect-ml
 
 python -m venv venv
 ```
