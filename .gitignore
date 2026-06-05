@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments and editors
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+.ipynb_checkpoints/
+
+# Generated data and model artifacts
+data/*.csv
+data/raw/*.csv
+data/processed/*.csv
+
+# Local scratch scripts
+reproduce_block.py
+
+# OS files
+.DS_Store
+Thumbs.db
